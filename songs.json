@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Aarzoo",
+    "artist": "Madhur Dhir, Khan",
+    "album": "New Hindi Song 2026",
+    "mood": "Romantic",
+    "file": "songs/aarzu2.mp3",
+    "cover": "aarzu2.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Arz Kiya H",
+    "artist": "Anuv Jain",
+    "album": "Anuv Jain X Lost Stories",
+    "mood": "Chill",
+    "file": "songs/arz kiya h2.mp3",
+    "cover": "arzkiyah.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "album": "Believer",
+    "mood": "Energetic",
+    "file": "songs/believer2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 4,
+    "title": "Fairytale",
+    "artist": "Alexander Rybak",
+    "album": "Fairytale",
+    "mood": "Happy",
+    "file": "songs/fairytale2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 5,
+    "title": "Girls Like You",
+    "artist": "Maroon 5, Cardi B",
+    "album": "Girls Like You (Single)",
+    "mood": "Romantic",
+    "file": "songs/girl like you2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 6,
+    "title": "Happier",
+    "artist": "Marshmello, Bastille",
+    "album": "Happier",
+    "mood": "Sad",
+    "file": "songs/happier2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 7,
+    "title": "Kalyani",
+    "artist": "",
+    "album": "",
+    "mood": "Chill",
+    "file": "songs/kalyani2.mp3",
+    "cover": "kalyani.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Mann Mera",
+    "artist": "",
+    "album": "",
+    "mood": "Romantic",
+    "file": "songs/mannmera2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 9,
+    "title": "One Name",
+    "artist": "Anirudh Ravichander",
+    "album": "New Tamil Song 2026",
+    "mood": "Energetic",
+    "file": "songs/one name2.mp3",
+    "cover": "onename.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Senorita",
+    "artist": "",
+    "album": "",
+    "mood": "Happy",
+    "file": "songs/senorita2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 11,
+    "title": "Tainu Khabar Nhi",
+    "artist": "Arijit Singh",
+    "album": "Zee Music Company",
+    "mood": "Romantic",
+    "file": "songs/tainu khabar nhi2.mp3",
+    "cover": "music.png"
+  },
+  {
+    "id": 12,
+    "title": "Zigane",
+    "artist": "Dhanda Nyoliwala",
+    "album": "New Haryanvi Song 2026",
+    "mood": "Energetic",
+    "file": "songs/zigane2.mp3",
+    "cover": "zigane2.jpg"
+  }
+]

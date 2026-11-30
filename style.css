@@ -1,0 +1,1038 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.nav {
+    margin: 10px 10px 0px 10px;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.hamburger {
+    filter: invert();
+    display: none;
+}
+
+.Premium,
+.Support,
+.Download,
+.Install,
+.SignUp {
+    border-style: none;
+    background-color: black;
+    font-weight: bolder;
+    padding: 6px;
+    color: rgb(155, 152, 152);
+    cursor: pointer;
+}
+
+.link1 {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    color: rgb(155, 152, 152);
+}
+
+.link1:hover {
+    transform: scale(1.1);
+    color: white;
+}
+
+.Login {
+    padding: 12px 25px 12px 25px;
+    background-color: white;
+    font-size: 12px;
+    border-radius: 46px;
+    font-weight: bolder;
+    border-style: none;
+}
+
+.Login a {
+    text-decoration: none;
+    color: black;
+}
+
+.Login:hover {
+    transform: scale(1.08);
+}
+
+.ul1 {
+    /* border: 2px solid red; */
+    gap: 20px;
+    margin: 0px 45px 0px 0px;
+}
+
+.ul2 {
+    /* border: 2px solid red; */
+    gap: 20px;
+}
+
+.ul1,
+.ul2 {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.glass {
+    filter: invert();
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.home,
+.logo {
+    cursor: pointer;
+}
+
+.home,
+.logo img {
+    filter: invert();
+}
+
+.input {
+    width: 247px;
+    height: 27px;
+    border-radius: 19px;
+    background-color: #1f1f1f;
+    padding-left: 39px;
+    border-style: none;
+    color: white;
+}
+
+.search {
+    position: relative;
+}
+
+.left {
+    /* border: 2px solid red; */
+    border-style: none;
+    width: 25%;
+    margin: 10px 5px 0px 10px;
+    background-color: #1f1f1f;
+    height: 55vh;
+    border-radius: 6px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    position: relative;
+}
+
+.left::-webkit-scrollbar {
+    width: 10px;
+}
+
+.left::-webkit-scrollbar-track {
+    background: black;
+}
+
+.left::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+.left::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+.link {
+    position: fixed;
+    z-index: 1;
+    bottom: 0px;
+    margin-left: 15px;
+}
+
+.link ul li a {
+    text-decoration: none;
+    color: rgb(155, 152, 152);
+    font-size: 12px;
+}
+
+.link a:hover {
+    color: white;
+}
+
+.link ul {
+    list-style: none;
+
+}
+
+.link span a {
+    color: rgb(155, 152, 152);
+    font-size: 12px;
+}
+
+.foot {
+    display: flex;
+    flex-direction: column;
+}
+
+.globe {
+    text-align: center;
+    width: 13px;
+    margin: 0px 10px 0px 0px;
+    filter: invert();
+}
+
+.capsule {
+    margin: 5px 0px 0px 0px;
+    padding: 5px;
+    border-radius: 18px;
+    border: 1px solid white;
+    color: white;
+    background-color: #1f1f1f;
+    cursor: pointer;
+}
+
+.capsule:hover {
+    transform: scale(1.05);
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.heading h2 {
+    font-size: 17px;
+    margin: 12px 0px 0px 12px
+}
+
+.heading button {
+    font-size: 12px;
+    background-color: #313131;
+    border-style: none;
+    border-radius: 21px;
+    margin: 12px 12px 0px 0px;
+    padding: 8px 10px 8px 10px;
+    color: white;
+}
+
+.heading button:hover {
+    background-color: #494949;
+}
+
+.plus {
+    width: 12px;
+    filter: invert();
+}
+
+.right {
+    /* border: 2px solid red; */
+    border-style: none;
+    width: 75%;
+    margin: 10px 10px 0px 0px;
+    background-color: #1f1f1f;
+    height: 83vh;
+    border-radius: 6px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    position: relative;
+}
+
+.right::-webkit-scrollbar {
+    width: 10px;
+}
+
+.right::-webkit-scrollbar-track {
+    background: black;
+}
+
+.right::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+.right::-webkit-scrollbar-thumb:hover {
+    background: #666;
+}
+
+.container {
+    display: flex;
+    gap: 12px;
+    height: 100vh;
+    /* overflow-y: scroll; */
+}
+
+.heading2 h2 {
+    font-size: 27px;
+    margin: 34px 0px 20px 20px;
+}
+
+.point {
+    cursor: pointer;
+}
+
+.trend {
+    cursor: pointer;
+}
+
+.card {
+    /* border: 2px solid green; */
+    border-style: none;
+    width: 145px;
+    height: 234px;
+    margin: 0px 12px 0px 12px;
+    /* background-color: green; */
+    position: relative;
+    padding: 5px 10px 5px 5px;
+    border-radius: 8px;
+
+    box-sizing: border-box;
+}
+
+.card:hover {
+    background-color: #353434;
+}
+
+.card1 img {
+    width: 135px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.card1 p {
+    font-size: 12px;
+    color: rgb(209, 206, 206);
+}
+
+.card1 {
+    /* border: 2px solid red; */
+    border-style: none;
+    width: 135px;
+    /* margin: 0px 12px 0px 12px; */
+    position: absolute;
+    z-index: 1;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.web {
+    text-decoration: none;
+    color: white;
+}
+
+.para {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.gaana {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 5px;
+}
+
+.playbar {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: fixed;
+    bottom: 0;
+    z-index: 1;
+    width: 68.5vw;
+    background-color: rgb(46, 49, 46);
+    height: 7%;
+    padding: 12px 12px 25px 12px;
+}
+
+.songInfo {
+    font-size: 15px;
+    width: 30%;
+}
+.shuffleButton{
+    filter: invert();
+    position: absolute;
+    left: 250px ;
+}
+.shuffle{
+    width: 15px;
+}
+.time{
+    position: absolute;
+    right: 12px;
+}
+.info{
+    display: flex;
+}
+
+.songButtons {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    position: absolute;
+    left: 400px;
+    top: 30px;
+    gap: 10px;
+    filter: invert();
+    fill: azure;
+    cursor: pointer;
+}
+.songButtons #previous,#next,#play{
+    width: 20px;
+}
+.bar {
+    width: 97%;
+    height: 5px;
+    appearance: none;
+    cursor: pointer;
+    background: #555;
+    border-radius: 10px;
+    outline: none;
+    position: absolute;
+    bottom: 12px;
+}
+.bar::-webkit-slider-thumb {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.bar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.songCarton {
+    font-size: 12px;
+    /* cursor: pointer; */
+}
+
+.item,
+.item1,
+.item2,
+.item3,
+.item4,
+.item5,
+.item6,
+.item7,
+.item8,
+.item9,
+.item10,
+.item11 {
+    display: flex;
+    margin: 15px 0px 0px 15px;
+    column-gap: 5px;
+    cursor: pointer;
+}
+.item:hover,
+.item1:hover,
+.item2:hover,
+.item3:hover,
+.item4:hover,
+.item5:hover,
+.item6:hover,
+.item7:hover,
+.item8:hover,
+.item9:hover,
+.item10:hover,
+.item11:hover {
+    color: rgb(155, 152, 152);
+}
+
+@media (max-width:967px) {
+    body{
+        width: 100%;
+    }
+    .right {
+        width: 100%;
+        height: 97%;
+        padding: 0px 23px 0px 0px;
+    }
+    .gaana {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .playbar {
+        width: 100%;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .left {
+        position: fixed;
+        left: -100%;
+    }
+
+    .left.active {
+        transition: left 0.3s ease;
+        z-index: 1000;
+        left: 0;
+        height: 100%;
+        width: 334px;
+    }
+}
+
+.moodSong {
+    display: flex;
+    margin: 15px 0px 0px 15px;
+    column-gap: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.moodSong:hover {
+    color: rgb(155, 152, 152);
+}
+
+.customPlaylists {
+    margin-top: 15px;
+    padding: 0 10px;
+}
+
+.customPlaylist {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.customPlaylist:hover {
+    background-color: #353535;
+}
+
+.playlistIcon {
+    font-size: 22px;
+}
+
+.playlistName {
+    font-size: 14px;
+    color: white;
+}
+
+.playlistCount {
+    font-size: 11px;
+    color: #aaa;
+}
+
+
+/* ADD SONGS BUTTON */
+
+.addSongsButton {
+    margin: 20px 15px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: #313131;
+    color: white;
+    cursor: pointer;
+}
+
+.addSongsButton:hover {
+    background-color: #494949;
+}
+
+
+/* POPUP BACKGROUND */
+
+.playlistOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* POPUP */
+
+.playlistPopup {
+    width: 400px;
+    max-height: 80vh;
+    overflow-y: auto;
+
+    background-color: #282828;
+    color: white;
+
+    border-radius: 10px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.playlistPopup h2 {
+    margin-bottom: 8px;
+}
+
+.playlistPopup p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+
+/* SONG CHECKBOX */
+
+.songCheckbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px;
+    margin-bottom: 4px;
+
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.songCheckbox:hover {
+    background-color: #383838;
+}
+
+.songCheckbox span {
+    flex: 1;
+}
+
+.songCheckbox small {
+    color: #aaa;
+}
+
+
+/* POPUP BUTTONS */
+
+.popupButtons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.popupButtons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#cancelSongs {
+    background-color: #444;
+    color: white;
+}
+
+#saveSongs {
+    background-color: #444;
+    color: white;
+    font-weight: bold;
+}
+
+.customPlaylists {
+    margin-top: 15px;
+    padding: 0 10px;
+}
+
+.customPlaylist {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.customPlaylist:hover {
+    background-color: #353535;
+}
+
+.playlistIcon {
+    font-size: 22px;
+}
+
+.playlistDetails {
+    flex: 1;
+    cursor: pointer;
+}
+
+.playlistName {
+    font-size: 14px;
+    color: white;
+}
+
+.playlistCount {
+    font-size: 11px;
+    color: #aaa;
+}
+
+.deletePlaylist {
+    border: none;
+    background: transparent;
+    color: #aaa;
+    font-size: 14px;
+    padding: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.deletePlaylist:hover {
+    background-color: #555;
+    color: white;
+}
+
+.moodSong {
+    display: flex;
+    margin: 15px 0 0 15px;
+    column-gap: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.moodSong:hover {
+    color: rgb(155, 152, 152);
+}
+
+.addSongsButton {
+    margin: 20px 15px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: #313131;
+    color: white;
+    cursor: pointer;
+}
+
+.addSongsButton:hover {
+    background-color: #494949;
+}
+
+.playlistOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playlistPopup {
+    width: 400px;
+    max-height: 80vh;
+    overflow-y: auto;
+
+    background-color: #282828;
+    color: white;
+
+    border-radius: 10px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.playlistPopup h2 {
+    margin-bottom: 8px;
+}
+
+.playlistPopup p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.songCheckbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px;
+    margin-bottom: 4px;
+
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.songCheckbox:hover {
+    background-color: #383838;
+}
+
+.songCheckbox span {
+    flex: 1;
+}
+
+.songCheckbox small {
+    color: #aaa;
+}
+
+.popupButtons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.popupButtons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#cancelSongs {
+    background-color: #444;
+    color: white;
+}
+
+#saveSongs {
+    background-color: #444;
+    color: white;
+    font-weight: bold;
+}
+
+/* ======================================================
+   MOOD SELECTOR
+====================================================== */
+
+.moodSelector {
+    margin: 12px;
+    padding: 12px;
+    background-color: #292929;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.moodSelector label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 8px;
+}
+
+#moodSelect {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 20px;
+    border: 1px solid #555;
+    background-color: #1f1f1f;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+}
+
+#moodSelect:hover {
+    background-color: #303030;
+    border-color: #777;
+}
+
+#moodSelect:focus {
+    border-color: #aaa;
+}
+
+#moodSelect option {
+    background-color: #1f1f1f;
+    color: white;
+}
+
+
+/* ======================================================
+   MOOD PLAYLIST SONGS
+====================================================== */
+
+.moodSong {
+    display: flex;
+    margin: 15px 0 0 15px;
+    column-gap: 5px;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+/* .moodSong:hover {
+    color: rgb(155, 152, 152);
+} */
+
+
+/* ======================================================
+   CUSTOM PLAYLISTS
+====================================================== */
+
+.customPlaylists {
+    margin-top: 15px;
+}
+
+.customPlaylist {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 12px;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.customPlaylist:hover {
+    background-color: #353535;
+}
+
+.playlistIcon {
+    font-size: 20px;
+}
+
+.playlistDetails {
+    flex: 1;
+}
+
+.playlistName {
+    color: white;
+    font-size: 13px;
+}
+
+.playlistCount {
+    color: #aaa;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.deletePlaylist {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* ======================================================
+   ADD SONGS BUTTON
+====================================================== */
+
+.addSongsButton {
+    margin: 15px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: #313131;
+    color: white;
+    cursor: pointer;
+}
+
+.addSongsButton:hover {
+    background-color: #494949;
+}
+
+
+/* ======================================================
+   PLAYLIST POPUP
+====================================================== */
+
+.playlistOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.playlistPopup {
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background-color: #282828;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.playlistPopup h2 {
+    margin-bottom: 8px;
+}
+
+.playlistPopup p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.songCheckbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.songCheckbox:hover {
+    background-color: #383838;
+}
+
+.songCheckbox span {
+    flex: 1;
+}
+
+.songCheckbox small {
+    color: #aaa;
+}
+
+.popupButtons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.popupButtons button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#cancelSongs {
+    background-color: #444;
+    color: white;
+}
+
+#saveSongs {
+    background-color: white;
+    color: black;
+}
+/* Supabase-backed song library */
+.song-row { display:flex; margin:15px 0 0 15px; column-gap:5px; cursor:pointer; font-size:12px; }
+.song-row:hover,.song-row.playing { color:#1ed760; }
+.playlistDetails { display:flex; align-items:center; gap:10px; flex:1; }
+.deletePlaylist { background:transparent; color:white; border:0; cursor:pointer; padding:5px; }
+.app-message { display:none; position:fixed; z-index:3000; bottom:95px; left:50%; transform:translateX(-50%); max-width:min(600px,90vw); padding:12px 18px; border-radius:8px; background:#333; color:white; box-shadow:0 4px 20px #0008; font:14px Arial,sans-serif; }
+.app-message.show { display:block; }
+.app-message.error { background:#7a2424; }
